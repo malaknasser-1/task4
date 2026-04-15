@@ -1,0 +1,126 @@
+ body{
+    background-color: #99AD7A;
+    /* background-image: url(image/back.jpg);
+    background-repeat: no-repeat; */
+    
+} 
+.card{
+    width: 500px;
+       height: 733px;
+    background-color: #DCCCAC;
+margin: auto;
+border-radius: 30px;
+}
+.im{
+    
+     width: 200px;
+    height: 200px;
+     border-radius: 50%;    margin-left: 152px;;
+    margin-top: 2%;
+}
+.pa{
+       font-size: 175%;
+      text-align: center;
+      margin-top: auto;
+}
+.pa1{
+      
+          font-size: 102%;
+    text-align: center;
+    margin-top: -6%;
+   
+}
+.skills{
+    width: 103px;
+    height: 35px;
+    background-color: #99AD7A;
+margin: auto;
+border-radius: 5px;
+margin-left: 2%;
+}
+.h{
+   text-align: center; 
+}
+.skills1{
+    width: 103px;
+    height: 35px;
+    background-color: #99AD7A;
+border-radius: 5px;
+ margin-left: 24%;
+ margin-top: -10%;
+}
+.skills2{
+    width: 103px;
+    height: 35px;
+    background-color: #99AD7A;
+
+border-radius: 5px;
+    margin-left: 47%;
+    margin-top: -10%;
+}
+.skills4{
+    width: 103px;
+    height: 35px;
+    background-color: #99AD7A;
+border-radius: 5px;
+        margin-left: 70%;
+    margin-top: -10%;
+}
+.about{
+        margin-top: -4%;
+}
+.Projects{
+      width: 211px;
+    height: 134px;
+    background-color: #99AD7A;
+    border-radius: 20px;
+    margin-left: 15%;
+}
+.Projects1{
+      width: 378px;
+    height: 160px;
+    background-color: #99AD7A;
+    border-radius: 20px;
+    margin-left: 2%;
+    margin-top: -3%;
+}
+/* body {
+    font-family: Arial;
+    background-color: #f2f2f2;
+}
+
+.card {
+    width: 300px;
+    background: white;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 50px auto;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.card h2 {
+    margin: 10px 0;
+}
+
+.card p {
+    color: gray;
+}
+
+.card button {
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.card button:hover {
+    background-color: #0056b3;
+} */
